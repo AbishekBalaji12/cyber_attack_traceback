@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+kafka-python
+pymongo
+joblib
+python-dateutil
